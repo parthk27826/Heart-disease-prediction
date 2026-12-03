@@ -1,0 +1,919 @@
+Age,Sex,ChestPain,BloodPressure,Cholesterol,MaxHeartRate,Exercise,HeartDisease
+40,Male,Moderate,140,289,172,No,No
+49,Female,Light pain,160,180,156,No,Yes
+37,Male,Moderate,130,283,98,No,No
+48,Female,None,138,214,108,Yes,Yes
+54,Male,Light pain,150,195,122,No,No
+39,Male,Light pain,120,339,170,No,No
+45,Female,Moderate,130,237,170,No,No
+54,Male,Moderate,110,208,142,No,No
+37,Male,None,140,207,130,Yes,Yes
+48,Female,Moderate,120,284,120,No,No
+37,Female,Light pain,130,211,142,No,No
+58,Male,Moderate,136,164,99,Yes,Yes
+39,Male,Moderate,120,204,145,No,No
+49,Male,None,140,234,140,Yes,Yes
+42,Female,Light pain,115,211,137,No,No
+54,Female,Moderate,120,273,150,No,No
+38,Male,None,110,196,166,No,Yes
+43,Female,Moderate,120,201,165,No,No
+60,Male,None,100,248,125,No,Yes
+36,Male,Moderate,120,267,160,No,Yes
+43,Female,Typical,100,223,142,No,No
+44,Male,Moderate,120,184,142,No,No
+49,Female,Moderate,124,201,164,No,No
+44,Male,Moderate,150,288,150,Yes,Yes
+40,Male,Light pain,130,215,138,No,No
+36,Male,Light pain,130,209,178,No,No
+53,Male,None,124,260,112,Yes,No
+52,Male,Moderate,120,284,118,No,No
+53,Female,Moderate,113,468,127,No,No
+51,Male,Moderate,125,188,145,No,No
+53,Male,Light pain,145,518,130,No,Yes
+56,Male,Light pain,130,167,114,No,No
+54,Male,None,125,224,122,No,Yes
+41,Male,None,130,172,130,No,Yes
+43,Female,Moderate,150,186,154,No,No
+32,Male,Moderate,125,254,155,No,No
+65,Male,None,140,306,87,Yes,Yes
+41,Female,Moderate,110,250,142,No,No
+48,Female,Moderate,120,177,148,No,No
+48,Female,None,150,227,130,Yes,No
+54,Female,Moderate,150,230,130,No,No
+54,Female,Light pain,130,294,100,Yes,Yes
+35,Male,Moderate,150,264,168,No,No
+52,Male,Light pain,140,259,170,No,No
+43,Male,None,120,175,120,Yes,Yes
+59,Male,Light pain,130,318,120,Yes,No
+37,Male,None,120,223,168,No,No
+50,Male,Moderate,140,216,170,No,No
+36,Male,Light pain,112,340,184,No,No
+41,Male,None,110,289,170,No,Yes
+50,Male,None,130,233,121,Yes,Yes
+47,Female,None,120,205,98,Yes,Yes
+45,Male,Moderate,140,224,122,No,No
+41,Female,Moderate,130,245,150,No,No
+52,Female,None,130,180,140,Yes,No
+51,Female,Moderate,160,194,170,No,No
+31,Male,None,120,270,153,Yes,Yes
+58,Male,Light pain,130,213,140,No,Yes
+54,Male,None,150,365,134,No,No
+52,Male,None,112,342,96,Yes,Yes
+49,Male,Moderate,100,253,174,No,No
+43,Female,Light pain,150,254,175,No,No
+45,Male,None,140,224,144,No,No
+46,Male,None,120,277,125,Yes,Yes
+50,Female,Moderate,110,202,145,No,No
+37,Female,Moderate,120,260,130,No,No
+45,Female,None,132,297,144,No,No
+32,Male,Moderate,110,225,184,No,No
+52,Male,None,160,246,82,Yes,Yes
+44,Male,None,150,412,170,No,No
+57,Male,Moderate,140,265,145,Yes,Yes
+44,Male,Moderate,130,215,135,No,No
+52,Male,None,120,182,150,No,Yes
+44,Female,None,120,218,115,No,No
+55,Male,None,140,268,128,Yes,Yes
+46,Male,Light pain,150,163,116,No,No
+32,Male,None,118,529,130,No,Yes
+35,Female,None,140,167,150,No,No
+52,Male,Moderate,140,100,138,Yes,No
+49,Male,None,130,206,170,No,Yes
+55,Male,Light pain,110,277,160,No,No
+54,Male,Moderate,120,238,154,No,No
+63,Male,None,150,223,115,No,Yes
+52,Male,Moderate,160,196,165,No,No
+56,Male,None,150,213,125,Yes,Yes
+66,Male,None,140,139,94,Yes,Yes
+65,Male,None,170,263,112,Yes,Yes
+53,Female,Moderate,140,216,142,Yes,No
+43,Male,Typical,120,291,155,No,Yes
+55,Male,None,140,229,110,Yes,No
+49,Female,Moderate,110,208,160,No,No
+39,Male,None,130,307,140,No,No
+52,Female,Moderate,120,210,148,No,No
+48,Male,None,160,329,92,Yes,Yes
+39,Female,Light pain,110,182,180,No,No
+58,Male,None,130,263,140,Yes,Yes
+43,Male,Moderate,142,207,138,No,No
+39,Male,Light pain,160,147,160,No,No
+56,Male,None,120,85,140,No,No
+41,Male,Moderate,125,269,144,No,No
+65,Male,None,130,275,115,Yes,Yes
+51,Male,None,130,179,100,No,No
+40,Female,None,150,392,130,No,Yes
+40,Male,None,120,466,152,Yes,Yes
+46,Male,None,118,186,124,No,Yes
+57,Male,Moderate,140,260,140,No,No
+48,Female,None,120,254,110,No,No
+34,Male,Moderate,150,214,168,No,No
+50,Male,None,140,129,135,No,No
+39,Male,Moderate,190,241,106,No,No
+59,Female,Moderate,130,188,124,No,No
+57,Male,None,150,255,92,Yes,Yes
+47,Male,None,140,276,125,Yes,No
+38,Male,Moderate,140,297,150,No,No
+49,Female,Light pain,130,207,135,No,No
+33,Female,None,100,246,150,Yes,Yes
+38,Male,None,120,282,170,No,Yes
+59,Female,None,130,338,130,Yes,Yes
+35,Female,Typical,120,160,185,No,No
+34,Male,Typical,140,156,180,No,Yes
+47,Female,Light pain,135,248,170,No,Yes
+52,Female,Light pain,125,272,139,No,No
+46,Male,None,110,240,140,No,No
+58,Female,Moderate,180,393,110,Yes,Yes
+58,Male,Moderate,130,230,150,No,No
+54,Male,Moderate,120,246,110,No,No
+34,Female,Moderate,130,161,190,No,No
+48,Female,None,108,163,175,No,No
+54,Female,Moderate,120,230,140,No,No
+42,Male,Light pain,120,228,152,Yes,No
+38,Male,Light pain,145,292,130,No,No
+46,Male,None,110,202,150,Yes,Yes
+56,Male,None,170,388,122,Yes,Yes
+56,Male,None,150,230,124,Yes,Yes
+61,Female,None,130,294,120,Yes,No
+49,Male,Light pain,115,265,175,No,Yes
+43,Female,Moderate,120,215,175,No,No
+39,Male,Moderate,120,241,146,No,No
+54,Male,None,140,166,118,Yes,Yes
+43,Male,None,150,247,130,Yes,Yes
+52,Male,None,160,331,94,Yes,Yes
+50,Male,None,140,341,125,Yes,Yes
+47,Male,None,160,291,158,Yes,Yes
+53,Male,None,140,243,155,No,No
+56,Female,Moderate,120,279,150,No,Yes
+39,Male,None,110,273,132,No,No
+42,Male,Moderate,120,198,155,No,No
+43,Female,Moderate,120,249,176,No,No
+50,Male,Moderate,120,168,160,No,No
+54,Male,None,130,603,125,Yes,Yes
+39,Male,Moderate,130,215,120,No,No
+48,Male,Moderate,100,159,100,No,No
+40,Male,Moderate,130,275,150,No,No
+55,Male,None,120,270,140,No,No
+41,Male,Moderate,120,291,160,No,No
+56,Male,None,155,342,150,Yes,Yes
+38,Male,None,110,190,150,Yes,Yes
+49,Male,None,140,185,130,No,No
+44,Male,None,130,290,100,Yes,Yes
+54,Male,Moderate,160,195,130,No,No
+59,Male,None,140,264,119,Yes,Yes
+49,Male,None,128,212,96,Yes,Yes
+47,Male,Moderate,160,263,174,No,No
+42,Male,Moderate,120,196,150,No,No
+52,Female,Moderate,140,225,140,No,No
+46,Male,Typical,140,272,175,No,Yes
+50,Male,None,140,231,140,Yes,Yes
+48,Male,Moderate,140,238,118,No,No
+58,Male,None,135,222,100,No,No
+58,Male,Light pain,140,179,160,No,No
+29,Male,Moderate,120,243,160,No,No
+40,Male,Light pain,140,235,188,No,No
+53,Male,Moderate,140,320,162,No,No
+49,Male,Light pain,140,187,172,No,No
+52,Male,None,140,266,134,Yes,Yes
+43,Male,None,140,288,135,Yes,Yes
+54,Male,None,140,216,105,No,Yes
+59,Male,Moderate,140,287,150,No,No
+37,Male,Light pain,130,194,150,No,No
+46,Female,None,130,238,90,No,No
+52,Male,None,130,225,120,Yes,Yes
+51,Male,Moderate,130,224,150,No,No
+52,Male,None,140,404,124,Yes,Yes
+46,Male,None,110,238,140,Yes,No
+54,Female,Moderate,160,312,130,No,No
+58,Male,Light pain,160,211,92,No,Yes
+58,Male,Moderate,130,251,110,No,No
+41,Male,None,120,237,138,Yes,Yes
+50,Female,None,120,328,110,Yes,No
+53,Male,None,180,285,120,Yes,Yes
+46,Male,None,180,280,120,No,No
+50,Male,Moderate,170,209,116,No,No
+48,Male,Moderate,130,245,160,No,No
+45,Male,Light pain,135,192,110,No,No
+41,Female,Moderate,125,184,180,No,No
+62,Female,Typical,160,193,116,No,No
+49,Male,None,120,297,132,No,No
+42,Male,Moderate,150,268,136,No,No
+53,Male,None,120,246,116,Yes,Yes
+57,Female,Typical,130,308,98,No,No
+47,Male,Typical,110,249,150,No,No
+46,Male,Light pain,120,230,150,No,No
+42,Male,Light pain,160,147,146,No,No
+31,Female,Moderate,100,219,150,No,No
+56,Male,Moderate,130,184,100,No,No
+50,Male,None,150,215,140,Yes,No
+35,Male,Moderate,120,308,180,No,No
+35,Male,Moderate,110,257,140,No,Yes
+28,Male,Moderate,130,132,185,No,No
+54,Male,None,125,216,140,No,Yes
+48,Male,None,106,263,110,No,Yes
+50,Female,Light pain,140,288,140,Yes,Yes
+56,Male,Light pain,130,276,128,Yes,No
+56,Female,Light pain,130,219,164,No,No
+47,Male,None,150,226,98,Yes,Yes
+30,Female,Typical,170,237,170,No,No
+39,Male,None,110,280,150,No,Yes
+54,Male,Light pain,120,217,137,No,No
+55,Male,Moderate,140,196,150,No,No
+29,Male,Moderate,140,263,170,No,No
+46,Male,None,130,222,112,No,Yes
+51,Female,None,160,303,150,Yes,Yes
+48,Female,Light pain,120,195,125,No,No
+33,Male,Light pain,120,298,185,No,No
+55,Male,Moderate,120,256,137,No,No
+50,Male,None,145,264,150,No,Yes
+53,Male,Light pain,120,195,140,No,No
+38,Male,None,92,117,134,Yes,Yes
+41,Male,Moderate,120,295,170,No,No
+37,Female,None,130,173,184,No,No
+37,Male,None,130,315,158,No,No
+40,Male,Light pain,130,281,167,No,No
+38,Female,Moderate,120,275,129,No,No
+41,Male,None,112,250,142,No,No
+54,Female,Moderate,140,309,140,No,No
+39,Male,Moderate,120,200,160,Yes,No
+41,Male,None,120,336,118,Yes,Yes
+55,Male,Typical,140,295,136,No,Yes
+48,Male,None,160,355,99,Yes,Yes
+48,Male,None,160,193,102,Yes,Yes
+55,Male,Moderate,145,326,155,No,No
+54,Male,None,200,198,142,Yes,Yes
+55,Male,Moderate,160,292,143,Yes,Yes
+43,Female,Moderate,120,266,118,No,No
+48,Male,None,160,268,103,Yes,Yes
+54,Male,Typical,120,171,137,No,No
+54,Male,Light pain,120,237,150,Yes,Yes
+48,Male,None,122,275,150,Yes,Yes
+45,Male,None,130,219,130,Yes,Yes
+49,Male,None,130,341,120,Yes,Yes
+44,Male,None,135,491,135,No,Yes
+48,Male,None,120,260,115,No,Yes
+61,Male,None,125,292,115,Yes,No
+62,Male,Moderate,140,271,152,No,No
+55,Male,None,145,248,96,Yes,Yes
+53,Female,Light pain,120,274,130,No,No
+55,Female,Moderate,130,394,150,No,No
+36,Male,Light pain,150,160,172,No,No
+51,Female,Light pain,150,200,120,No,No
+55,Female,Moderate,122,320,155,No,No
+46,Male,Moderate,140,275,165,Yes,No
+54,Female,Moderate,120,221,138,No,No
+46,Male,None,120,231,115,Yes,Yes
+59,Male,None,130,126,125,No,Yes
+47,Male,Light pain,140,193,145,Yes,Yes
+54,Male,Moderate,160,305,175,No,No
+52,Male,None,130,298,110,Yes,Yes
+34,Male,Moderate,98,220,150,No,No
+54,Male,None,130,242,91,Yes,Yes
+47,Female,Light pain,130,235,145,No,No
+45,Male,None,120,225,140,No,No
+32,Female,Moderate,105,198,165,No,No
+55,Male,None,140,201,130,Yes,Yes
+55,Male,Light pain,120,220,134,No,No
+45,Female,Moderate,180,295,180,No,No
+59,Male,Light pain,180,213,100,No,No
+51,Male,Light pain,135,160,150,No,Yes
+52,Male,None,170,223,126,Yes,Yes
+57,Female,None,180,347,126,Yes,No
+54,Female,Moderate,130,253,155,No,No
+60,Male,Light pain,120,246,135,No,No
+49,Male,None,150,222,122,No,Yes
+51,Female,Light pain,130,220,160,Yes,No
+55,Female,Moderate,110,344,160,No,No
+42,Male,None,140,358,170,No,No
+51,Female,Light pain,110,190,120,No,No
+59,Male,None,140,169,140,No,No
+53,Male,Moderate,120,181,132,No,No
+48,Female,Moderate,133,308,156,No,No
+36,Male,Moderate,120,166,180,No,No
+48,Male,Light pain,110,211,138,No,No
+47,Female,Moderate,140,257,135,No,No
+53,Male,None,130,182,148,No,No
+65,Male,None,115,0,93,Yes,Yes
+32,Male,Typical,95,0,127,No,Yes
+61,Male,None,105,0,110,Yes,Yes
+50,Male,None,145,0,139,Yes,Yes
+57,Male,None,110,0,131,Yes,Yes
+51,Male,None,110,0,92,No,Yes
+47,Male,None,110,0,149,No,Yes
+60,Male,None,160,0,149,No,Yes
+55,Male,Moderate,140,0,150,No,No
+53,Male,None,125,0,120,No,Yes
+62,Female,None,120,0,123,Yes,Yes
+51,Male,None,95,0,126,No,Yes
+51,Female,None,120,0,127,Yes,Yes
+55,Male,None,115,0,155,No,Yes
+53,Male,Moderate,130,0,120,No,No
+58,Male,None,115,0,138,No,Yes
+57,Male,None,95,0,182,No,Yes
+65,Male,None,155,0,154,No,No
+60,Male,None,125,0,110,No,Yes
+41,Male,None,125,0,176,No,Yes
+34,Male,None,115,0,154,No,Yes
+53,Male,None,80,0,141,Yes,No
+74,Male,Moderate,145,0,123,No,Yes
+57,Male,Light pain,105,0,148,No,Yes
+56,Male,None,140,0,121,Yes,Yes
+61,Male,None,130,0,77,No,Yes
+68,Male,None,145,0,136,No,Yes
+59,Male,Light pain,125,0,175,No,Yes
+63,Male,None,100,0,109,No,Yes
+38,Female,None,105,0,166,No,Yes
+62,Male,None,115,0,128,Yes,Yes
+46,Male,None,100,0,133,No,Yes
+42,Male,None,105,0,128,Yes,Yes
+45,Male,Light pain,110,0,138,No,No
+59,Male,None,125,0,119,Yes,Yes
+52,Male,None,95,0,82,Yes,Yes
+60,Male,None,130,0,130,Yes,Yes
+60,Male,Light pain,115,0,143,No,Yes
+56,Male,None,115,0,82,No,Yes
+38,Male,Light pain,100,0,179,No,No
+40,Male,None,95,0,144,No,Yes
+51,Male,None,130,0,170,No,Yes
+62,Male,Typical,120,0,134,No,Yes
+72,Male,Light pain,160,0,114,No,No
+63,Male,None,150,0,154,No,Yes
+63,Male,None,140,0,149,No,Yes
+64,Female,None,95,0,145,No,Yes
+43,Male,None,100,0,122,No,Yes
+64,Male,None,110,0,114,Yes,Yes
+61,Male,None,110,0,113,No,Yes
+52,Male,None,130,0,120,No,Yes
+51,Male,None,120,0,104,No,Yes
+69,Male,None,135,0,130,No,Yes
+59,Male,None,120,0,115,No,Yes
+48,Male,None,115,0,128,No,Yes
+69,Male,None,137,0,104,Yes,Yes
+36,Male,None,110,0,125,Yes,Yes
+53,Male,None,120,0,120,No,Yes
+43,Male,None,140,0,140,Yes,Yes
+56,Male,None,120,0,100,Yes,Yes
+58,Male,None,130,0,100,Yes,Yes
+55,Male,None,120,0,92,No,Yes
+67,Male,Typical,145,0,125,No,Yes
+46,Male,None,115,0,113,Yes,Yes
+53,Male,Moderate,120,0,95,No,Yes
+38,Male,Light pain,115,0,128,Yes,Yes
+53,Male,Light pain,105,0,115,No,Yes
+62,Male,Light pain,160,0,72,Yes,Yes
+47,Male,None,160,0,124,Yes,Yes
+56,Male,Light pain,155,0,99,No,Yes
+56,Male,None,120,0,148,No,Yes
+56,Male,Light pain,120,0,97,No,No
+64,Female,None,200,0,140,Yes,Yes
+61,Male,None,150,0,117,Yes,Yes
+68,Male,None,135,0,120,Yes,Yes
+57,Male,None,140,0,120,Yes,Yes
+63,Male,None,150,0,86,Yes,Yes
+60,Male,None,135,0,63,Yes,Yes
+66,Male,None,150,0,108,Yes,Yes
+63,Male,None,185,0,98,Yes,Yes
+59,Male,None,135,0,115,Yes,Yes
+61,Male,None,125,0,105,Yes,Yes
+73,Female,Light pain,160,0,121,No,Yes
+47,Male,Light pain,155,0,118,Yes,Yes
+65,Male,None,160,0,122,No,Yes
+70,Male,None,140,0,157,Yes,Yes
+50,Male,None,120,0,156,Yes,Yes
+60,Male,None,160,0,99,Yes,Yes
+50,Male,None,115,0,120,Yes,Yes
+43,Male,None,115,0,145,Yes,Yes
+38,Female,None,110,0,156,No,Yes
+54,Male,None,120,0,155,No,Yes
+61,Male,None,150,0,105,Yes,Yes
+42,Male,None,145,0,99,Yes,Yes
+53,Male,None,130,0,135,Yes,Yes
+55,Male,None,140,0,83,No,Yes
+61,Male,None,160,0,145,No,Yes
+51,Male,None,140,0,60,No,Yes
+70,Male,None,115,0,92,Yes,Yes
+61,Male,None,130,0,115,No,Yes
+38,Male,None,150,0,120,Yes,Yes
+57,Male,None,160,0,98,Yes,Yes
+38,Male,None,135,0,150,No,Yes
+62,Female,Typical,140,0,143,No,Yes
+58,Male,None,170,0,105,Yes,Yes
+52,Male,None,165,0,122,Yes,Yes
+61,Male,Light pain,200,0,70,No,Yes
+50,Female,None,160,0,110,No,Yes
+51,Male,None,130,0,163,No,Yes
+65,Male,None,145,0,67,No,Yes
+52,Male,None,135,0,128,Yes,Yes
+47,Male,Light pain,110,0,120,Yes,Yes
+35,Male,None,120,0,130,Yes,Yes
+57,Male,None,140,0,100,Yes,Yes
+62,Male,None,115,0,72,Yes,Yes
+59,Male,None,110,0,94,No,Yes
+53,Male,Light pain,160,0,122,Yes,Yes
+62,Male,None,150,0,78,No,Yes
+54,Male,None,180,0,150,No,Yes
+56,Male,None,125,0,103,Yes,Yes
+56,Male,Light pain,125,0,98,No,Yes
+54,Male,None,130,0,110,Yes,Yes
+66,Female,None,155,0,90,No,Yes
+63,Male,None,140,260,112,Yes,Yes
+44,Male,None,130,209,127,No,No
+60,Male,None,132,218,140,Yes,Yes
+55,Male,None,142,228,149,Yes,Yes
+66,Male,Light pain,110,213,99,Yes,No
+66,Male,Light pain,120,0,120,No,No
+65,Male,None,150,236,105,Yes,Yes
+60,Male,Light pain,180,0,140,Yes,No
+60,Male,Light pain,120,0,141,Yes,Yes
+60,Male,Moderate,160,267,157,No,Yes
+56,Male,Moderate,126,166,140,No,No
+59,Male,None,140,0,117,Yes,Yes
+62,Male,None,110,0,120,Yes,Yes
+63,Male,Light pain,133,0,120,Yes,Yes
+57,Male,None,128,0,148,Yes,Yes
+62,Male,None,120,220,86,No,No
+63,Male,None,170,177,84,Yes,Yes
+46,Male,None,110,236,125,Yes,Yes
+63,Male,None,126,0,120,No,No
+60,Male,None,152,0,118,Yes,No
+58,Male,None,116,0,124,No,Yes
+64,Male,None,120,0,106,No,Yes
+63,Male,Light pain,130,0,111,Yes,Yes
+74,Male,Light pain,138,0,116,No,No
+52,Male,Light pain,128,0,180,No,Yes
+69,Male,None,130,0,129,No,Yes
+51,Male,None,128,0,125,Yes,Yes
+60,Male,None,130,186,140,Yes,Yes
+56,Male,None,120,100,120,Yes,Yes
+55,Male,Light pain,136,228,124,Yes,Yes
+54,Male,None,130,0,117,Yes,Yes
+77,Male,None,124,171,110,Yes,Yes
+63,Male,None,160,230,105,Yes,Yes
+55,Male,Light pain,0,0,155,No,Yes
+52,Male,Light pain,122,0,110,Yes,Yes
+64,Male,None,144,0,122,Yes,Yes
+60,Male,None,140,281,118,Yes,Yes
+60,Male,None,120,0,133,Yes,No
+58,Male,None,136,203,123,Yes,Yes
+59,Male,None,154,0,131,Yes,No
+61,Male,Light pain,120,0,80,Yes,Yes
+40,Male,None,125,0,165,No,Yes
+61,Male,None,134,0,86,No,Yes
+41,Male,None,104,0,111,No,No
+57,Male,None,139,277,118,Yes,Yes
+63,Male,None,136,0,84,Yes,Yes
+59,Male,None,122,233,117,Yes,Yes
+51,Male,None,128,0,107,No,No
+59,Male,Light pain,131,0,128,Yes,Yes
+42,Male,Light pain,134,240,160,No,No
+55,Male,Light pain,120,0,125,Yes,Yes
+63,Female,Moderate,132,0,130,No,No
+62,Male,None,152,153,97,Yes,Yes
+56,Male,Moderate,124,224,161,No,No
+53,Male,None,126,0,106,No,Yes
+68,Male,None,138,0,130,Yes,Yes
+53,Male,None,154,0,140,Yes,Yes
+60,Male,Light pain,141,316,122,Yes,Yes
+62,Male,Moderate,131,0,130,No,No
+59,Male,None,178,0,120,Yes,Yes
+51,Male,None,132,218,139,No,No
+61,Male,None,110,0,108,Yes,Yes
+57,Male,None,130,311,148,Yes,Yes
+56,Male,Light pain,170,0,123,Yes,Yes
+58,Male,Moderate,126,0,110,Yes,Yes
+69,Male,Light pain,140,0,118,No,Yes
+67,Male,Typical,142,270,125,No,Yes
+58,Male,None,120,0,106,Yes,Yes
+65,Male,None,134,0,112,Yes,Yes
+63,Male,Moderate,139,217,128,Yes,Yes
+55,Male,Moderate,110,214,180,No,No
+57,Male,None,140,214,144,Yes,Yes
+65,Male,Typical,140,252,135,No,No
+54,Male,None,136,220,140,Yes,Yes
+72,Male,Light pain,120,214,102,Yes,Yes
+75,Male,None,170,203,108,No,Yes
+49,Male,Typical,130,0,145,No,Yes
+51,Male,Light pain,137,339,127,Yes,Yes
+60,Male,None,142,216,110,Yes,Yes
+64,Female,None,142,276,140,Yes,Yes
+58,Male,None,132,458,69,No,No
+61,Male,None,146,241,148,Yes,Yes
+67,Male,None,160,384,130,Yes,Yes
+62,Male,None,135,297,130,Yes,Yes
+65,Male,None,136,248,140,Yes,Yes
+63,Male,None,130,308,138,Yes,Yes
+69,Male,None,140,208,140,Yes,Yes
+51,Male,None,132,227,138,No,No
+62,Male,None,158,210,112,Yes,Yes
+55,Male,Light pain,136,245,131,Yes,Yes
+75,Male,None,136,225,112,Yes,Yes
+40,Male,Light pain,106,240,80,Yes,No
+67,Male,None,120,0,150,No,Yes
+58,Male,None,110,198,110,No,Yes
+60,Male,None,136,195,126,No,No
+63,Male,None,160,267,88,Yes,Yes
+35,Male,Light pain,123,161,153,No,No
+62,Male,Typical,112,258,150,Yes,Yes
+43,Male,None,122,0,120,No,Yes
+63,Male,Light pain,130,0,160,No,No
+68,Male,Light pain,150,195,132,No,Yes
+65,Male,None,150,235,120,Yes,Yes
+48,Male,Light pain,102,0,110,Yes,Yes
+63,Male,None,96,305,121,Yes,Yes
+64,Male,None,130,223,128,No,No
+61,Male,None,120,282,135,Yes,Yes
+50,Male,None,144,349,120,Yes,Yes
+59,Male,None,124,160,117,Yes,Yes
+55,Male,None,150,160,150,No,No
+45,Male,Light pain,130,236,144,No,No
+65,Male,None,144,312,113,Yes,Yes
+61,Male,Moderate,139,283,135,No,No
+49,Male,Light pain,131,142,127,Yes,Yes
+72,Male,None,143,211,109,Yes,Yes
+50,Male,None,133,218,128,Yes,Yes
+64,Male,None,143,306,115,Yes,Yes
+55,Male,None,116,186,102,No,Yes
+63,Male,None,110,252,140,Yes,Yes
+59,Male,None,125,222,135,Yes,Yes
+56,Male,None,130,0,122,Yes,Yes
+62,Male,Light pain,133,0,119,Yes,Yes
+74,Male,None,150,258,130,Yes,Yes
+54,Male,None,130,202,112,Yes,Yes
+57,Male,None,110,197,100,No,No
+62,Male,Light pain,138,204,122,Yes,Yes
+76,Male,Light pain,104,113,120,No,Yes
+54,Female,None,138,274,105,Yes,Yes
+70,Male,None,170,192,129,Yes,Yes
+61,Female,Moderate,140,298,120,Yes,No
+48,Male,None,132,272,139,No,No
+48,Male,Light pain,132,220,162,No,Yes
+61,Male,Typical,142,200,100,No,Yes
+66,Male,None,112,261,140,No,Yes
+68,Male,Typical,139,181,135,No,No
+55,Male,None,172,260,73,No,Yes
+62,Male,Light pain,120,220,86,No,No
+71,Male,Light pain,144,221,108,Yes,Yes
+74,Male,Typical,145,216,116,Yes,Yes
+53,Male,Light pain,155,175,160,No,No
+58,Male,Light pain,150,219,118,Yes,Yes
+75,Male,None,160,310,112,Yes,No
+56,Male,Light pain,137,208,122,Yes,Yes
+58,Male,Light pain,137,232,124,Yes,Yes
+64,Male,None,134,273,102,Yes,Yes
+54,Male,Light pain,133,203,137,No,No
+54,Male,Moderate,132,182,141,No,No
+59,Male,None,140,274,154,Yes,No
+55,Male,None,135,204,126,Yes,Yes
+57,Male,None,144,270,160,Yes,Yes
+61,Male,None,141,292,115,Yes,Yes
+41,Male,None,150,171,128,Yes,No
+71,Male,None,130,221,115,Yes,Yes
+38,Male,None,110,289,105,Yes,Yes
+55,Male,None,158,217,110,Yes,Yes
+56,Male,None,128,223,119,Yes,Yes
+69,Male,None,140,110,109,Yes,Yes
+64,Male,None,150,193,135,Yes,Yes
+72,Male,None,160,123,130,No,Yes
+69,Male,None,142,210,112,Yes,Yes
+56,Male,None,137,282,126,Yes,Yes
+62,Male,None,139,170,120,Yes,Yes
+67,Male,None,146,369,110,Yes,Yes
+57,Male,None,156,173,119,Yes,Yes
+69,Male,None,145,289,110,Yes,Yes
+51,Male,None,131,152,130,Yes,Yes
+48,Male,None,140,208,159,Yes,Yes
+69,Male,None,122,216,84,Yes,Yes
+69,Male,Light pain,142,271,126,No,No
+64,Male,None,141,244,116,Yes,Yes
+57,Male,Moderate,180,285,120,No,Yes
+53,Male,None,124,243,122,Yes,Yes
+37,Male,Light pain,118,240,165,No,No
+67,Male,None,140,219,122,Yes,Yes
+74,Male,Light pain,140,237,94,No,Yes
+63,Male,Moderate,136,165,133,No,No
+58,Male,None,100,213,110,No,No
+61,Male,None,190,287,150,Yes,Yes
+64,Male,None,130,258,130,No,Yes
+58,Male,None,160,256,113,Yes,Yes
+60,Male,None,130,186,140,Yes,Yes
+57,Male,None,122,264,100,No,Yes
+55,Male,Light pain,133,185,136,No,No
+55,Male,None,120,226,127,Yes,Yes
+56,Male,None,130,203,98,No,Yes
+57,Male,None,130,207,96,Yes,No
+61,Male,Light pain,140,284,123,Yes,Yes
+61,Male,Light pain,120,337,98,Yes,Yes
+74,Male,None,155,310,112,Yes,Yes
+68,Male,Light pain,134,254,151,Yes,No
+51,Female,None,114,258,96,No,No
+62,Male,None,160,254,108,Yes,Yes
+53,Male,None,144,300,128,Yes,Yes
+62,Male,None,158,170,138,Yes,Yes
+46,Male,None,134,310,126,No,Yes
+54,Female,None,127,333,154,No,Yes
+62,Male,Typical,135,139,137,No,No
+55,Male,None,122,223,100,No,Yes
+58,Male,None,140,385,135,No,No
+62,Male,Moderate,120,254,93,Yes,Yes
+70,Male,None,130,322,109,No,Yes
+67,Female,Light pain,115,564,160,No,No
+57,Male,Moderate,124,261,141,No,Yes
+64,Male,None,128,263,105,Yes,No
+74,Female,Moderate,120,269,121,Yes,No
+65,Male,None,120,177,140,No,No
+56,Male,Light pain,130,256,142,Yes,Yes
+59,Male,None,110,239,142,Yes,Yes
+60,Male,None,140,293,170,No,Yes
+63,Female,None,150,407,154,No,Yes
+59,Male,None,135,234,161,No,No
+53,Male,None,142,226,111,Yes,No
+44,Male,Light pain,140,235,180,No,No
+61,Male,Typical,134,234,145,No,Yes
+57,Female,None,128,303,159,No,No
+71,Female,None,112,149,125,No,No
+46,Male,None,140,311,120,Yes,Yes
+53,Male,None,140,203,155,Yes,Yes
+64,Male,Typical,110,211,144,Yes,No
+40,Male,Typical,140,199,178,Yes,No
+67,Male,None,120,229,129,Yes,Yes
+48,Male,Moderate,130,245,180,No,No
+43,Male,None,115,303,181,No,No
+47,Male,None,112,204,143,No,No
+54,Female,Moderate,132,288,159,Yes,No
+48,Female,Light pain,130,275,139,No,No
+46,Female,None,138,243,152,Yes,No
+51,Female,Light pain,120,295,157,No,No
+58,Male,Light pain,112,230,165,No,Yes
+71,Female,Light pain,110,265,130,No,No
+57,Male,Light pain,128,229,150,No,Yes
+66,Male,None,160,228,138,No,No
+37,Female,Light pain,120,215,170,No,No
+59,Male,None,170,326,140,Yes,Yes
+50,Male,None,144,200,126,Yes,Yes
+48,Male,None,130,256,150,Yes,Yes
+61,Male,None,140,207,138,Yes,Yes
+59,Male,Typical,160,273,125,No,Yes
+42,Male,Light pain,130,180,150,No,No
+48,Male,None,122,222,186,No,No
+40,Male,None,152,223,181,No,Yes
+62,Female,None,124,209,163,No,No
+44,Male,Light pain,130,233,179,Yes,No
+46,Male,Moderate,101,197,156,No,No
+59,Male,Light pain,126,218,134,No,Yes
+58,Male,Light pain,140,211,165,No,No
+49,Male,Light pain,118,149,126,No,Yes
+44,Male,None,110,197,177,No,Yes
+66,Male,Moderate,160,246,120,Yes,Yes
+65,Female,None,150,225,114,No,Yes
+42,Male,None,136,315,125,Yes,Yes
+52,Male,Moderate,128,205,184,No,No
+65,Female,Light pain,140,417,157,No,No
+63,Female,Moderate,140,195,179,No,No
+45,Female,Moderate,130,234,175,No,No
+41,Female,Moderate,105,198,168,No,No
+61,Male,None,138,166,125,Yes,Yes
+60,Female,Light pain,120,178,96,No,No
+59,Female,None,174,249,143,Yes,Yes
+62,Male,Moderate,120,281,103,No,Yes
+57,Male,Light pain,150,126,173,No,No
+51,Female,None,130,305,142,Yes,Yes
+44,Male,Light pain,120,226,169,No,No
+60,Female,Typical,150,240,171,No,No
+63,Male,Typical,145,233,150,No,No
+57,Male,None,150,276,112,Yes,Yes
+51,Male,None,140,261,186,Yes,No
+58,Female,Moderate,136,319,152,No,Yes
+44,Female,Light pain,118,242,149,No,No
+47,Male,Light pain,108,243,152,No,Yes
+61,Male,None,120,260,140,Yes,Yes
+57,Female,None,120,354,163,Yes,No
+70,Male,Moderate,156,245,143,No,No
+76,Female,Light pain,140,197,116,No,No
+67,Female,None,106,223,142,No,No
+45,Male,None,142,309,147,Yes,Yes
+45,Male,None,104,208,148,Yes,No
+39,Female,Light pain,94,199,179,No,No
+42,Female,Light pain,120,209,173,No,No
+56,Male,Moderate,120,236,178,No,No
+58,Male,None,146,218,105,No,Yes
+35,Male,None,120,198,130,Yes,Yes
+58,Male,None,150,270,111,Yes,Yes
+41,Male,Light pain,130,214,168,No,No
+57,Male,None,110,201,126,Yes,No
+42,Male,Typical,148,244,178,No,No
+62,Male,Moderate,128,208,140,No,No
+59,Male,Typical,178,270,145,No,No
+41,Female,Moderate,126,306,163,No,No
+50,Male,None,150,243,128,No,Yes
+59,Male,Moderate,140,221,164,Yes,No
+61,Female,None,130,330,169,No,Yes
+54,Male,None,124,266,109,Yes,Yes
+54,Male,None,110,206,108,Yes,Yes
+52,Male,None,125,212,168,No,Yes
+47,Male,None,110,275,118,Yes,Yes
+66,Male,None,120,302,151,No,No
+58,Male,None,100,234,156,No,Yes
+64,Female,Light pain,140,313,133,No,No
+50,Female,Moderate,120,244,162,No,No
+44,Female,Light pain,108,141,175,No,No
+67,Male,None,120,237,71,No,Yes
+49,Female,None,130,269,163,No,No
+57,Male,None,165,289,124,No,Yes
+63,Male,None,130,254,147,No,Yes
+48,Male,None,124,274,166,No,Yes
+51,Male,Light pain,100,222,143,Yes,No
+60,Female,None,150,258,157,No,Yes
+59,Male,None,140,177,162,Yes,Yes
+45,Female,Moderate,112,160,138,No,No
+55,Female,None,180,327,117,Yes,Yes
+41,Male,Moderate,110,235,153,No,No
+60,Female,None,158,305,161,No,Yes
+54,Female,Light pain,135,304,170,No,No
+42,Male,Moderate,120,295,162,No,No
+49,Female,Moderate,134,271,162,No,No
+46,Male,None,120,249,144,No,Yes
+56,Female,None,200,288,133,Yes,Yes
+66,Female,Typical,150,226,114,No,No
+56,Male,None,130,283,103,Yes,Yes
+49,Male,Light pain,120,188,139,No,Yes
+54,Male,None,122,286,116,Yes,Yes
+57,Male,None,152,274,88,Yes,Yes
+65,Female,Light pain,160,360,151,No,No
+54,Male,Light pain,125,273,152,No,No
+54,Female,Light pain,160,201,163,No,No
+62,Male,None,120,267,99,Yes,Yes
+52,Female,Light pain,136,196,169,No,No
+52,Male,Moderate,134,201,158,No,No
+60,Male,None,117,230,160,Yes,Yes
+63,Female,None,108,269,169,Yes,Yes
+66,Male,None,112,212,132,Yes,Yes
+42,Male,None,140,226,178,No,No
+64,Male,None,120,246,96,Yes,Yes
+54,Male,Light pain,150,232,165,No,No
+46,Female,Light pain,142,177,160,Yes,No
+67,Female,Light pain,152,277,172,No,No
+56,Male,None,125,249,144,Yes,Yes
+34,Female,Moderate,118,210,192,No,No
+57,Male,None,132,207,168,Yes,No
+64,Male,None,145,212,132,No,Yes
+59,Male,None,138,271,182,No,No
+50,Male,Light pain,140,233,163,No,Yes
+51,Male,Typical,125,213,125,Yes,No
+54,Male,Moderate,192,283,195,No,Yes
+53,Male,None,123,282,95,Yes,Yes
+52,Male,None,112,230,160,No,Yes
+40,Male,None,110,167,114,Yes,Yes
+58,Male,Light pain,132,224,173,No,Yes
+41,Female,Light pain,112,268,172,Yes,No
+41,Male,Light pain,112,250,179,No,No
+50,Female,Light pain,120,219,158,No,No
+54,Female,Light pain,108,267,167,No,No
+64,Female,None,130,303,122,No,No
+51,Female,Light pain,130,256,149,No,No
+46,Female,Moderate,105,204,172,No,No
+55,Male,None,140,217,111,Yes,Yes
+45,Male,Moderate,128,308,170,No,No
+56,Male,Typical,120,193,162,No,No
+66,Female,None,178,228,165,Yes,Yes
+38,Male,Typical,120,231,182,Yes,Yes
+62,Female,None,150,244,154,Yes,Yes
+55,Male,Moderate,130,262,155,No,No
+58,Male,None,128,259,130,Yes,Yes
+43,Male,None,110,211,161,No,No
+64,Female,None,180,325,154,Yes,No
+50,Female,None,110,254,159,No,No
+53,Male,Light pain,130,197,152,No,No
+45,Female,None,138,236,152,Yes,No
+65,Male,Typical,138,282,174,No,Yes
+69,Male,Typical,160,234,131,No,No
+69,Male,Light pain,140,254,146,No,Yes
+67,Male,None,100,299,125,Yes,Yes
+68,Female,Light pain,120,211,115,No,No
+34,Male,Typical,118,182,174,No,No
+62,Female,None,138,294,106,No,Yes
+51,Male,None,140,298,122,Yes,Yes
+46,Male,Light pain,150,231,147,No,Yes
+67,Male,None,125,254,163,No,Yes
+50,Male,Light pain,129,196,163,No,No
+42,Male,Light pain,120,240,194,No,No
+56,Female,None,134,409,150,Yes,Yes
+41,Male,None,110,172,158,No,Yes
+42,Female,None,102,265,122,No,No
+53,Male,Light pain,130,246,173,No,No
+43,Male,Light pain,130,315,162,No,No
+56,Male,None,132,184,105,Yes,Yes
+52,Male,None,108,233,147,No,No
+62,Female,None,140,394,157,No,No
+70,Male,Light pain,160,269,112,Yes,Yes
+54,Male,None,140,239,160,No,No
+70,Male,None,145,174,125,Yes,Yes
+54,Male,Moderate,108,309,156,No,No
+35,Male,None,126,282,156,Yes,Yes
+48,Male,Light pain,124,255,175,No,No
+55,Female,Moderate,135,250,161,No,No
+58,Female,None,100,248,122,No,No
+54,Female,Light pain,110,214,158,No,No
+69,Female,Typical,140,239,151,No,No
+77,Male,None,125,304,162,Yes,Yes
+68,Male,Light pain,118,277,151,No,No
+58,Male,None,125,300,171,No,Yes
+60,Male,None,125,258,141,Yes,Yes
+51,Male,None,140,299,173,Yes,Yes
+55,Male,None,160,289,145,Yes,Yes
+52,Male,Typical,152,298,178,No,No
+60,Female,Light pain,102,318,160,No,No
+58,Male,Light pain,105,240,154,Yes,No
+64,Male,Light pain,125,309,131,Yes,Yes
+37,Male,Light pain,130,250,187,No,No
+59,Male,Typical,170,288,159,No,Yes
+51,Male,Light pain,125,245,166,No,No
+43,Female,Light pain,122,213,165,No,No
+58,Male,None,128,216,131,Yes,Yes
+29,Male,Moderate,130,204,202,No,No
+41,Female,Moderate,130,204,172,No,No
+63,Female,Light pain,135,252,172,No,No
+51,Male,Light pain,94,227,154,Yes,No
+54,Male,Light pain,120,258,147,No,No
+44,Male,Moderate,120,220,170,No,No
+54,Male,None,110,239,126,Yes,Yes
+65,Male,None,135,254,127,No,Yes
+57,Male,Light pain,150,168,174,No,No
+63,Male,None,130,330,132,Yes,Yes
+35,Female,None,138,183,182,No,No
+41,Male,Moderate,135,203,132,No,No
+62,Female,Light pain,130,263,97,No,Yes
+43,Female,None,132,341,136,Yes,Yes
+58,Female,Typical,150,283,162,No,No
+52,Male,Typical,118,186,190,No,No
+61,Female,None,145,307,146,Yes,Yes
+39,Male,None,118,219,140,No,Yes
+45,Male,None,115,260,185,No,No
+52,Male,None,128,255,161,Yes,Yes
+62,Male,Light pain,130,231,146,No,No
+62,Female,None,160,164,145,No,Yes
+53,Female,None,138,234,160,No,No
+43,Male,None,120,177,120,Yes,Yes
+47,Male,Light pain,138,257,156,No,No
+52,Male,Moderate,120,325,172,No,No
+68,Male,Light pain,180,274,150,Yes,Yes
+39,Male,Light pain,140,321,182,No,No
+53,Female,None,130,264,143,No,No
+62,Female,None,140,268,160,No,Yes
+51,Female,Light pain,140,308,142,No,No
+60,Male,None,130,253,144,Yes,Yes
+65,Male,None,110,248,158,No,Yes
+65,Female,Light pain,155,269,148,No,No
+60,Male,Light pain,140,185,155,No,Yes
+60,Male,None,145,282,142,Yes,Yes
+54,Male,None,120,188,113,No,Yes
+44,Male,Moderate,130,219,188,No,No
+44,Male,None,112,290,153,No,Yes
+51,Male,Light pain,110,175,123,No,No
+59,Male,Light pain,150,212,157,No,No
+71,Female,Moderate,160,302,162,No,No
+61,Male,Light pain,150,243,137,Yes,No
+55,Male,None,132,353,132,Yes,Yes
+64,Male,Light pain,140,335,158,No,Yes
+43,Male,None,150,247,171,No,No
+58,Female,Light pain,120,340,172,No,No
+60,Male,None,130,206,132,Yes,Yes
+58,Male,Moderate,120,284,160,No,Yes
+49,Male,Moderate,130,266,171,No,No
+48,Male,Moderate,110,229,168,No,Yes
+52,Male,Light pain,172,199,162,No,No
+44,Male,Moderate,120,263,173,No,No
+56,Female,Moderate,140,294,153,No,No
+57,Male,None,140,192,148,No,No
+67,Male,None,160,286,108,Yes,Yes
+53,Female,Light pain,128,216,115,No,No
+52,Male,Light pain,138,223,169,No,No
+43,Male,None,132,247,143,Yes,Yes
+52,Male,None,128,204,156,Yes,Yes
+59,Male,Typical,134,204,162,No,Yes
+64,Male,Typical,170,227,155,No,No
+66,Female,Light pain,146,278,152,No,No
+39,Female,Light pain,138,220,152,No,No
+57,Male,Moderate,154,232,164,No,Yes
+58,Female,None,130,197,131,No,No
+57,Male,None,110,335,143,Yes,Yes
+47,Male,Light pain,130,253,179,No,No
+55,Female,None,128,205,130,Yes,Yes
+35,Male,Moderate,122,192,174,No,No
+61,Male,None,148,203,161,No,Yes
+58,Male,None,114,318,140,No,Yes
+58,Female,None,170,225,146,Yes,Yes
+58,Male,Moderate,125,220,144,No,No
+56,Male,Moderate,130,221,163,No,No
+56,Male,Moderate,120,240,169,No,No
+67,Male,Light pain,152,212,150,No,Yes
+55,Female,Moderate,132,342,166,No,No
+44,Male,None,120,169,144,Yes,Yes
+63,Male,None,140,187,144,Yes,Yes
+63,Female,None,124,197,136,Yes,Yes
+41,Male,Moderate,120,157,182,No,No
+59,Male,None,164,176,90,No,Yes
+57,Female,None,140,241,123,Yes,Yes
+45,Male,Typical,110,264,132,No,Yes
+68,Male,None,144,193,141,No,Yes
+57,Male,None,130,131,115,Yes,Yes
+57,Female,Moderate,130,236,174,No,Yes
+38,Male,Light pain,138,175,173,No,No
